@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/868008ebd1ef4868a0bffc8568cb098f/artifacts
+end_time: 1773773885756
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: 868008ebd1ef4868a0bffc8568cb098f
+run_name: placid-skink-67
+run_uuid: 868008ebd1ef4868a0bffc8568cb098f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773773883929
+status: 3
+tags: []
+user_id: root

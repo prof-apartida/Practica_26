@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/813414169282858893/f5ad0e83953c453daca65bf753f283b1/artifacts
+end_time: 1773775791083
+entry_point_name: ''
+experiment_id: '813414169282858893'
+lifecycle_stage: active
+run_id: f5ad0e83953c453daca65bf753f283b1
+run_name: angry-snail-906
+run_uuid: f5ad0e83953c453daca65bf753f283b1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773775785396
+status: 3
+tags: []
+user_id: root
